@@ -324,7 +324,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     color: const Color(AppColors.softOrangeBgValue),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
-                      color: const Color(AppColors.accentOrangeValue).withValues(alpha: 0.35),
+                      color: const Color(AppColors.accentOrangeValue).withOpacity(0.35),
                     ),
                   ),
                   child: Row(
@@ -533,7 +533,7 @@ class _HomeScreenState extends State<HomeScreen> {
         borderRadius: BorderRadius.circular(18),
         boxShadow: [
           BoxShadow(
-            color: const Color(AppColors.primaryGreenValue).withValues(alpha: 0.25),
+            color: const Color(AppColors.primaryGreenValue).withOpacity(0.25),
             blurRadius: 10,
             offset: const Offset(0, 4),
           ),
@@ -572,7 +572,7 @@ class _HomeScreenState extends State<HomeScreen> {
               TextButton(
                 style: TextButton.styleFrom(
                   foregroundColor: Colors.white,
-                  backgroundColor: Colors.white.withValues(alpha: 0.16),
+                  backgroundColor: Colors.white.withOpacity(0.16),
                 ),
                 onPressed: () => _openPanchayatPicker(s),
                 child: Text(s.changeLabel),
@@ -584,7 +584,7 @@ class _HomeScreenState extends State<HomeScreen> {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.14),
+                color: Colors.white.withOpacity(0.14),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Text(
@@ -775,7 +775,7 @@ class _HomeScreenState extends State<HomeScreen> {
         return Material(
           color: Colors.white,
           elevation: 2,
-          shadowColor: item.color.withValues(alpha: 0.2),
+          shadowColor: item.color.withOpacity(0.2),
           borderRadius: BorderRadius.circular(20),
           child: InkWell(
             borderRadius: BorderRadius.circular(20),
@@ -785,7 +785,7 @@ class _HomeScreenState extends State<HomeScreen> {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(20),
                 border: Border.all(
-                  color: item.color.withValues(alpha: 0.22),
+                  color: item.color.withOpacity(0.22),
                   width: 1.3,
                 ),
               ),
@@ -796,7 +796,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     width: 58,
                     height: 58,
                     decoration: BoxDecoration(
-                      color: item.color.withValues(alpha: 0.12),
+                      color: item.color.withOpacity(0.12),
                       shape: BoxShape.circle,
                     ),
                     child: Icon(
@@ -860,10 +860,10 @@ class _StatCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: accentColor.withValues(alpha: 0.25)),
+        border: Border.all(color: accentColor.withOpacity(0.25)),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.04),
+            color: Colors.black.withOpacity(0.04),
             blurRadius: 6,
             offset: const Offset(0, 2),
           ),
@@ -917,7 +917,7 @@ class _FixedLocationPill extends StatelessWidget {
         color: const Color(AppColors.softGreenBgValue),
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: const Color(AppColors.primaryGreenValue).withValues(alpha: 0.25),
+          color: const Color(AppColors.primaryGreenValue).withOpacity(0.25),
         ),
       ),
       child: Column(
@@ -952,7 +952,7 @@ class _MiniWhiteMetric extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.14),
+        color: Colors.white.withOpacity(0.14),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Column(

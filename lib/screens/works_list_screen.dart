@@ -186,7 +186,7 @@ class _WorksListScreenState extends State<WorksListScreen> {
                         ),
                         child: ListTile(
                           leading: CircleAvatar(
-                            backgroundColor: color.withValues(alpha: 0.14),
+                            backgroundColor: color.withOpacity(0.14),
                             child: Icon(_categoryIcon(cat), color: color),
                           ),
                           title: Text(

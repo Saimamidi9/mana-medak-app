@@ -188,7 +188,7 @@ class _PhotoKuliScreenState extends State<PhotoKuliScreen> {
               color: const Color(AppColors.softGreenBgValue),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: const Color(AppColors.primaryGreenValue).withValues(alpha: 0.3),
+                color: const Color(AppColors.primaryGreenValue).withOpacity(0.3),
               ),
             ),
             child: Row(
@@ -242,7 +242,7 @@ class _PhotoKuliScreenState extends State<PhotoKuliScreen> {
                         color: const Color(AppColors.softOrangeBgValue),
                         borderRadius: BorderRadius.circular(14),
                         border: Border.all(
-                          color: const Color(AppColors.accentOrangeValue).withValues(alpha: 0.4),
+                          color: const Color(AppColors.accentOrangeValue).withOpacity(0.4),
                         ),
                       ),
                       child: Column(
