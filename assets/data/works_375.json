@@ -1,0 +1,2640 @@
+{
+  "title": "375 Permissible Rural Works - VB-G RAM G",
+  "titleTe": "375 రకాల గ్రామీణ ఉపాధి పనులు - VB-G RAM G",
+  "scheme": "VB-G RAM G (FY 2026-27)",
+  "district": "Medak, Telangana",
+  "total": 375,
+  "categories": [
+    "Water",
+    "Road",
+    "Pond",
+    "Plantation"
+  ],
+  "works": [
+    {
+      "id": 1,
+      "code": "W001",
+      "category": "Water",
+      "nameEn": "Check Dam Construction (Upstream Ridge Zone)",
+      "nameTe": "చెక్ డ్యామ్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 2,
+      "code": "W002",
+      "category": "Water",
+      "nameEn": "Percolation Tank Construction (Upstream Ridge Zone)",
+      "nameTe": "పెర్కోలేషన్ ట్యాంక్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 3,
+      "code": "W003",
+      "category": "Water",
+      "nameEn": "Contour Trenching (Upstream Ridge Zone)",
+      "nameTe": "కంటూర్ ట్రెంచ్ తవ్వకం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 4,
+      "code": "W004",
+      "category": "Water",
+      "nameEn": "Sunken Pond Excavation (Upstream Ridge Zone)",
+      "nameTe": "సంకెన్ పాండ్ తవ్వకం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 5,
+      "code": "W005",
+      "category": "Water",
+      "nameEn": "Rock Fill Dam (Upstream Ridge Zone)",
+      "nameTe": "రాక్ ఫిల్ డ్యామ్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 6,
+      "code": "W006",
+      "category": "Water",
+      "nameEn": "Loose Boulder Structure (Upstream Ridge Zone)",
+      "nameTe": "లూజ్ బౌల్డర్ స్ట్రక్చర్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 7,
+      "code": "W007",
+      "category": "Water",
+      "nameEn": "Staggered Contour Trench (Upstream Ridge Zone)",
+      "nameTe": "స్టాగర్డ్ కంటూర్ ట్రెంచ్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 8,
+      "code": "W008",
+      "category": "Water",
+      "nameEn": "Gully Plugging Work (Upstream Ridge Zone)",
+      "nameTe": "గల్లీ ప్లగింగ్ పని (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 9,
+      "code": "W009",
+      "category": "Water",
+      "nameEn": "Gabion Structure (Upstream Ridge Zone)",
+      "nameTe": "గేబియన్ స్ట్రక్చర్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 10,
+      "code": "W010",
+      "category": "Water",
+      "nameEn": "Recharge Pit Construction (Upstream Ridge Zone)",
+      "nameTe": "రీఛార్జ్ పిట్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 11,
+      "code": "W011",
+      "category": "Water",
+      "nameEn": "Soak Pit Construction (Upstream Ridge Zone)",
+      "nameTe": "సోక్ పిట్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 12,
+      "code": "W012",
+      "category": "Water",
+      "nameEn": "Rooftop Rainwater Harvesting Unit (Upstream Ridge Zone)",
+      "nameTe": "రూఫ్‌టాప్ వర్షపు నీటి సంరక్షణ యూనిట్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 13,
+      "code": "W013",
+      "category": "Water",
+      "nameEn": "Feeder Channel Desilting (Upstream Ridge Zone)",
+      "nameTe": "ఫీడర్ ఛానల్ పూడికతీత (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 14,
+      "code": "W014",
+      "category": "Water",
+      "nameEn": "Irrigation Canal Desilting (Upstream Ridge Zone)",
+      "nameTe": "సాగునీటి కాలువ పూడికతీత (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 15,
+      "code": "W015",
+      "category": "Water",
+      "nameEn": "Field Channel Lining & Repair (Upstream Ridge Zone)",
+      "nameTe": "పంట కాలువల మరమ్మత్తు (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 16,
+      "code": "W016",
+      "category": "Water",
+      "nameEn": "Mini Percolation Tank (Upstream Ridge Zone)",
+      "nameTe": "మినీ పెర్కోలేషన్ ట్యాంక్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 17,
+      "code": "W017",
+      "category": "Water",
+      "nameEn": "Dug-well Recharge Shaft (Upstream Ridge Zone)",
+      "nameTe": "బావి రీఛార్జ్ షాఫ్ట్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 18,
+      "code": "W018",
+      "category": "Water",
+      "nameEn": "Borewell Recharge Pit (Upstream Ridge Zone)",
+      "nameTe": "బోరు బావి రీఛార్జ్ పిట్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 19,
+      "code": "W019",
+      "category": "Water",
+      "nameEn": "Nala Bunding Work (Upstream Ridge Zone)",
+      "nameTe": "నాలా బండింగ్ పని (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 20,
+      "code": "W020",
+      "category": "Water",
+      "nameEn": "Sub-surface Dyke (Upstream Ridge Zone)",
+      "nameTe": "సబ్-సర్ఫేస్ డైక్ (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 21,
+      "code": "W021",
+      "category": "Water",
+      "nameEn": "Earthen Bunding (Upstream Ridge Zone)",
+      "nameTe": "మట్టి గట్టు నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 22,
+      "code": "W022",
+      "category": "Water",
+      "nameEn": "Stone Bunding (Upstream Ridge Zone)",
+      "nameTe": "రాతి గట్టు నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 23,
+      "code": "W023",
+      "category": "Water",
+      "nameEn": "Spring Shed Development (Upstream Ridge Zone)",
+      "nameTe": "స్ప్రింగ్ షెడ్ అభివృద్ధి (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 24,
+      "code": "W024",
+      "category": "Water",
+      "nameEn": "Water Harvesting Weir (Upstream Ridge Zone)",
+      "nameTe": "నీటి సంరక్షణ ఆనకట్ట (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 25,
+      "code": "W025",
+      "category": "Water",
+      "nameEn": "Check Wall Construction (Upstream Ridge Zone)",
+      "nameTe": "చెక్ వాల్ నిర్మాణం (ఎగువ ప్రాంతం)"
+    },
+    {
+      "id": 26,
+      "code": "W026",
+      "category": "Water",
+      "nameEn": "Check Dam Construction (Mid-slope Catchment)",
+      "nameTe": "చెక్ డ్యామ్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 27,
+      "code": "W027",
+      "category": "Water",
+      "nameEn": "Percolation Tank Construction (Mid-slope Catchment)",
+      "nameTe": "పెర్కోలేషన్ ట్యాంక్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 28,
+      "code": "W028",
+      "category": "Water",
+      "nameEn": "Contour Trenching (Mid-slope Catchment)",
+      "nameTe": "కంటూర్ ట్రెంచ్ తవ్వకం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 29,
+      "code": "W029",
+      "category": "Water",
+      "nameEn": "Sunken Pond Excavation (Mid-slope Catchment)",
+      "nameTe": "సంకెన్ పాండ్ తవ్వకం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 30,
+      "code": "W030",
+      "category": "Water",
+      "nameEn": "Rock Fill Dam (Mid-slope Catchment)",
+      "nameTe": "రాక్ ఫిల్ డ్యామ్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 31,
+      "code": "W031",
+      "category": "Water",
+      "nameEn": "Loose Boulder Structure (Mid-slope Catchment)",
+      "nameTe": "లూజ్ బౌల్డర్ స్ట్రక్చర్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 32,
+      "code": "W032",
+      "category": "Water",
+      "nameEn": "Staggered Contour Trench (Mid-slope Catchment)",
+      "nameTe": "స్టాగర్డ్ కంటూర్ ట్రెంచ్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 33,
+      "code": "W033",
+      "category": "Water",
+      "nameEn": "Gully Plugging Work (Mid-slope Catchment)",
+      "nameTe": "గల్లీ ప్లగింగ్ పని (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 34,
+      "code": "W034",
+      "category": "Water",
+      "nameEn": "Gabion Structure (Mid-slope Catchment)",
+      "nameTe": "గేబియన్ స్ట్రక్చర్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 35,
+      "code": "W035",
+      "category": "Water",
+      "nameEn": "Recharge Pit Construction (Mid-slope Catchment)",
+      "nameTe": "రీఛార్జ్ పిట్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 36,
+      "code": "W036",
+      "category": "Water",
+      "nameEn": "Soak Pit Construction (Mid-slope Catchment)",
+      "nameTe": "సోక్ పిట్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 37,
+      "code": "W037",
+      "category": "Water",
+      "nameEn": "Rooftop Rainwater Harvesting Unit (Mid-slope Catchment)",
+      "nameTe": "రూఫ్‌టాప్ వర్షపు నీటి సంరక్షణ యూనిట్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 38,
+      "code": "W038",
+      "category": "Water",
+      "nameEn": "Feeder Channel Desilting (Mid-slope Catchment)",
+      "nameTe": "ఫీడర్ ఛానల్ పూడికతీత (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 39,
+      "code": "W039",
+      "category": "Water",
+      "nameEn": "Irrigation Canal Desilting (Mid-slope Catchment)",
+      "nameTe": "సాగునీటి కాలువ పూడికతీత (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 40,
+      "code": "W040",
+      "category": "Water",
+      "nameEn": "Field Channel Lining & Repair (Mid-slope Catchment)",
+      "nameTe": "పంట కాలువల మరమ్మత్తు (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 41,
+      "code": "W041",
+      "category": "Water",
+      "nameEn": "Mini Percolation Tank (Mid-slope Catchment)",
+      "nameTe": "మినీ పెర్కోలేషన్ ట్యాంక్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 42,
+      "code": "W042",
+      "category": "Water",
+      "nameEn": "Dug-well Recharge Shaft (Mid-slope Catchment)",
+      "nameTe": "బావి రీఛార్జ్ షాఫ్ట్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 43,
+      "code": "W043",
+      "category": "Water",
+      "nameEn": "Borewell Recharge Pit (Mid-slope Catchment)",
+      "nameTe": "బోరు బావి రీఛార్జ్ పిట్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 44,
+      "code": "W044",
+      "category": "Water",
+      "nameEn": "Nala Bunding Work (Mid-slope Catchment)",
+      "nameTe": "నాలా బండింగ్ పని (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 45,
+      "code": "W045",
+      "category": "Water",
+      "nameEn": "Sub-surface Dyke (Mid-slope Catchment)",
+      "nameTe": "సబ్-సర్ఫేస్ డైక్ (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 46,
+      "code": "W046",
+      "category": "Water",
+      "nameEn": "Earthen Bunding (Mid-slope Catchment)",
+      "nameTe": "మట్టి గట్టు నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 47,
+      "code": "W047",
+      "category": "Water",
+      "nameEn": "Stone Bunding (Mid-slope Catchment)",
+      "nameTe": "రాతి గట్టు నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 48,
+      "code": "W048",
+      "category": "Water",
+      "nameEn": "Spring Shed Development (Mid-slope Catchment)",
+      "nameTe": "స్ప్రింగ్ షెడ్ అభివృద్ధి (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 49,
+      "code": "W049",
+      "category": "Water",
+      "nameEn": "Water Harvesting Weir (Mid-slope Catchment)",
+      "nameTe": "నీటి సంరక్షణ ఆనకట్ట (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 50,
+      "code": "W050",
+      "category": "Water",
+      "nameEn": "Check Wall Construction (Mid-slope Catchment)",
+      "nameTe": "చెక్ వాల్ నిర్మాణం (మధ్య వాలు ప్రాంతం)"
+    },
+    {
+      "id": 51,
+      "code": "W051",
+      "category": "Water",
+      "nameEn": "Check Dam Construction (Valley Bottom Stretch)",
+      "nameTe": "చెక్ డ్యామ్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 52,
+      "code": "W052",
+      "category": "Water",
+      "nameEn": "Percolation Tank Construction (Valley Bottom Stretch)",
+      "nameTe": "పెర్కోలేషన్ ట్యాంక్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 53,
+      "code": "W053",
+      "category": "Water",
+      "nameEn": "Contour Trenching (Valley Bottom Stretch)",
+      "nameTe": "కంటూర్ ట్రెంచ్ తవ్వకం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 54,
+      "code": "W054",
+      "category": "Water",
+      "nameEn": "Sunken Pond Excavation (Valley Bottom Stretch)",
+      "nameTe": "సంకెన్ పాండ్ తవ్వకం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 55,
+      "code": "W055",
+      "category": "Water",
+      "nameEn": "Rock Fill Dam (Valley Bottom Stretch)",
+      "nameTe": "రాక్ ఫిల్ డ్యామ్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 56,
+      "code": "W056",
+      "category": "Water",
+      "nameEn": "Loose Boulder Structure (Valley Bottom Stretch)",
+      "nameTe": "లూజ్ బౌల్డర్ స్ట్రక్చర్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 57,
+      "code": "W057",
+      "category": "Water",
+      "nameEn": "Staggered Contour Trench (Valley Bottom Stretch)",
+      "nameTe": "స్టాగర్డ్ కంటూర్ ట్రెంచ్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 58,
+      "code": "W058",
+      "category": "Water",
+      "nameEn": "Gully Plugging Work (Valley Bottom Stretch)",
+      "nameTe": "గల్లీ ప్లగింగ్ పని (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 59,
+      "code": "W059",
+      "category": "Water",
+      "nameEn": "Gabion Structure (Valley Bottom Stretch)",
+      "nameTe": "గేబియన్ స్ట్రక్చర్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 60,
+      "code": "W060",
+      "category": "Water",
+      "nameEn": "Recharge Pit Construction (Valley Bottom Stretch)",
+      "nameTe": "రీఛార్జ్ పిట్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 61,
+      "code": "W061",
+      "category": "Water",
+      "nameEn": "Soak Pit Construction (Valley Bottom Stretch)",
+      "nameTe": "సోక్ పిట్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 62,
+      "code": "W062",
+      "category": "Water",
+      "nameEn": "Rooftop Rainwater Harvesting Unit (Valley Bottom Stretch)",
+      "nameTe": "రూఫ్‌టాప్ వర్షపు నీటి సంరక్షణ యూనిట్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 63,
+      "code": "W063",
+      "category": "Water",
+      "nameEn": "Feeder Channel Desilting (Valley Bottom Stretch)",
+      "nameTe": "ఫీడర్ ఛానల్ పూడికతీత (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 64,
+      "code": "W064",
+      "category": "Water",
+      "nameEn": "Irrigation Canal Desilting (Valley Bottom Stretch)",
+      "nameTe": "సాగునీటి కాలువ పూడికతీత (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 65,
+      "code": "W065",
+      "category": "Water",
+      "nameEn": "Field Channel Lining & Repair (Valley Bottom Stretch)",
+      "nameTe": "పంట కాలువల మరమ్మత్తు (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 66,
+      "code": "W066",
+      "category": "Water",
+      "nameEn": "Mini Percolation Tank (Valley Bottom Stretch)",
+      "nameTe": "మినీ పెర్కోలేషన్ ట్యాంక్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 67,
+      "code": "W067",
+      "category": "Water",
+      "nameEn": "Dug-well Recharge Shaft (Valley Bottom Stretch)",
+      "nameTe": "బావి రీఛార్జ్ షాఫ్ట్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 68,
+      "code": "W068",
+      "category": "Water",
+      "nameEn": "Borewell Recharge Pit (Valley Bottom Stretch)",
+      "nameTe": "బోరు బావి రీఛార్జ్ పిట్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 69,
+      "code": "W069",
+      "category": "Water",
+      "nameEn": "Nala Bunding Work (Valley Bottom Stretch)",
+      "nameTe": "నాలా బండింగ్ పని (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 70,
+      "code": "W070",
+      "category": "Water",
+      "nameEn": "Sub-surface Dyke (Valley Bottom Stretch)",
+      "nameTe": "సబ్-సర్ఫేస్ డైక్ (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 71,
+      "code": "W071",
+      "category": "Water",
+      "nameEn": "Earthen Bunding (Valley Bottom Stretch)",
+      "nameTe": "మట్టి గట్టు నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 72,
+      "code": "W072",
+      "category": "Water",
+      "nameEn": "Stone Bunding (Valley Bottom Stretch)",
+      "nameTe": "రాతి గట్టు నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 73,
+      "code": "W073",
+      "category": "Water",
+      "nameEn": "Spring Shed Development (Valley Bottom Stretch)",
+      "nameTe": "స్ప్రింగ్ షెడ్ అభివృద్ధి (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 74,
+      "code": "W074",
+      "category": "Water",
+      "nameEn": "Water Harvesting Weir (Valley Bottom Stretch)",
+      "nameTe": "నీటి సంరక్షణ ఆనకట్ట (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 75,
+      "code": "W075",
+      "category": "Water",
+      "nameEn": "Check Wall Construction (Valley Bottom Stretch)",
+      "nameTe": "చెక్ వాల్ నిర్మాణం (లోయ ప్రాంతం)"
+    },
+    {
+      "id": 76,
+      "code": "W076",
+      "category": "Water",
+      "nameEn": "Check Dam Construction (Community Land Parcel)",
+      "nameTe": "చెక్ డ్యామ్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 77,
+      "code": "W077",
+      "category": "Water",
+      "nameEn": "Percolation Tank Construction (Community Land Parcel)",
+      "nameTe": "పెర్కోలేషన్ ట్యాంక్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 78,
+      "code": "W078",
+      "category": "Water",
+      "nameEn": "Contour Trenching (Community Land Parcel)",
+      "nameTe": "కంటూర్ ట్రెంచ్ తవ్వకం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 79,
+      "code": "W079",
+      "category": "Water",
+      "nameEn": "Sunken Pond Excavation (Community Land Parcel)",
+      "nameTe": "సంకెన్ పాండ్ తవ్వకం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 80,
+      "code": "W080",
+      "category": "Water",
+      "nameEn": "Rock Fill Dam (Community Land Parcel)",
+      "nameTe": "రాక్ ఫిల్ డ్యామ్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 81,
+      "code": "W081",
+      "category": "Water",
+      "nameEn": "Loose Boulder Structure (Community Land Parcel)",
+      "nameTe": "లూజ్ బౌల్డర్ స్ట్రక్చర్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 82,
+      "code": "W082",
+      "category": "Water",
+      "nameEn": "Staggered Contour Trench (Community Land Parcel)",
+      "nameTe": "స్టాగర్డ్ కంటూర్ ట్రెంచ్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 83,
+      "code": "W083",
+      "category": "Water",
+      "nameEn": "Gully Plugging Work (Community Land Parcel)",
+      "nameTe": "గల్లీ ప్లగింగ్ పని (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 84,
+      "code": "W084",
+      "category": "Water",
+      "nameEn": "Gabion Structure (Community Land Parcel)",
+      "nameTe": "గేబియన్ స్ట్రక్చర్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 85,
+      "code": "W085",
+      "category": "Water",
+      "nameEn": "Recharge Pit Construction (Community Land Parcel)",
+      "nameTe": "రీఛార్జ్ పిట్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 86,
+      "code": "W086",
+      "category": "Water",
+      "nameEn": "Soak Pit Construction (Community Land Parcel)",
+      "nameTe": "సోక్ పిట్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 87,
+      "code": "W087",
+      "category": "Water",
+      "nameEn": "Rooftop Rainwater Harvesting Unit (Community Land Parcel)",
+      "nameTe": "రూఫ్‌టాప్ వర్షపు నీటి సంరక్షణ యూనిట్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 88,
+      "code": "W088",
+      "category": "Water",
+      "nameEn": "Feeder Channel Desilting (Community Land Parcel)",
+      "nameTe": "ఫీడర్ ఛానల్ పూడికతీత (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 89,
+      "code": "W089",
+      "category": "Water",
+      "nameEn": "Irrigation Canal Desilting (Community Land Parcel)",
+      "nameTe": "సాగునీటి కాలువ పూడికతీత (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 90,
+      "code": "W090",
+      "category": "Water",
+      "nameEn": "Field Channel Lining & Repair (Community Land Parcel)",
+      "nameTe": "పంట కాలువల మరమ్మత్తు (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 91,
+      "code": "W091",
+      "category": "Water",
+      "nameEn": "Mini Percolation Tank (Community Land Parcel)",
+      "nameTe": "మినీ పెర్కోలేషన్ ట్యాంక్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 92,
+      "code": "W092",
+      "category": "Water",
+      "nameEn": "Dug-well Recharge Shaft (Community Land Parcel)",
+      "nameTe": "బావి రీఛార్జ్ షాఫ్ట్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 93,
+      "code": "W093",
+      "category": "Water",
+      "nameEn": "Borewell Recharge Pit (Community Land Parcel)",
+      "nameTe": "బోరు బావి రీఛార్జ్ పిట్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 94,
+      "code": "W094",
+      "category": "Water",
+      "nameEn": "Nala Bunding Work (Community Land Parcel)",
+      "nameTe": "నాలా బండింగ్ పని (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 95,
+      "code": "W095",
+      "category": "Water",
+      "nameEn": "Sub-surface Dyke (Community Land Parcel)",
+      "nameTe": "సబ్-సర్ఫేస్ డైక్ (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 96,
+      "code": "W096",
+      "category": "Water",
+      "nameEn": "Earthen Bunding (Community Land Parcel)",
+      "nameTe": "మట్టి గట్టు నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 97,
+      "code": "W097",
+      "category": "Water",
+      "nameEn": "Stone Bunding (Community Land Parcel)",
+      "nameTe": "రాతి గట్టు నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 98,
+      "code": "W098",
+      "category": "Water",
+      "nameEn": "Spring Shed Development (Community Land Parcel)",
+      "nameTe": "స్ప్రింగ్ షెడ్ అభివృద్ధి (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 99,
+      "code": "W099",
+      "category": "Water",
+      "nameEn": "Water Harvesting Weir (Community Land Parcel)",
+      "nameTe": "నీటి సంరక్షణ ఆనకట్ట (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 100,
+      "code": "W100",
+      "category": "Water",
+      "nameEn": "Check Wall Construction (Community Land Parcel)",
+      "nameTe": "చెక్ వాల్ నిర్మాణం (కమ్యూనిటీ భూమి)"
+    },
+    {
+      "id": 101,
+      "code": "R101",
+      "category": "Road",
+      "nameEn": "Gravel Road Formation (Phase-I Main Stretch)",
+      "nameTe": "గ్రావెల్ రోడ్డు నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 102,
+      "code": "R102",
+      "category": "Road",
+      "nameEn": "CC Road Laying (Phase-I Main Stretch)",
+      "nameTe": "సీసీ రోడ్డు నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 103,
+      "code": "R103",
+      "category": "Road",
+      "nameEn": "WBM Road Laying (Phase-I Main Stretch)",
+      "nameTe": "డబ్ల్యూబీఎం రోడ్డు నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 104,
+      "code": "R104",
+      "category": "Road",
+      "nameEn": "Earthen Approach Road (Phase-I Main Stretch)",
+      "nameTe": "మట్టి అప్రోచ్ రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 105,
+      "code": "R105",
+      "category": "Road",
+      "nameEn": "BT Road Shoulder Repair (Phase-I Main Stretch)",
+      "nameTe": "బీటీ రోడ్డు భుజాల మరమ్మత్తు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 106,
+      "code": "R106",
+      "category": "Road",
+      "nameEn": "Side Drain Construction (Phase-I Main Stretch)",
+      "nameTe": "సైడ్ డ్రైన్ నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 107,
+      "code": "R107",
+      "category": "Road",
+      "nameEn": "Box Culvert Construction (Phase-I Main Stretch)",
+      "nameTe": "బాక్స్ కల్వర్ట్ నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 108,
+      "code": "R108",
+      "category": "Road",
+      "nameEn": "Pipe Culvert Installation (Phase-I Main Stretch)",
+      "nameTe": "పైపు కల్వర్ట్ ఏర్పాటు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 109,
+      "code": "R109",
+      "category": "Road",
+      "nameEn": "Causeway Construction (Phase-I Main Stretch)",
+      "nameTe": "కాజ్‌వే నిర్మాణం (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 110,
+      "code": "R110",
+      "category": "Road",
+      "nameEn": "Retaining Wall Along Road (Phase-I Main Stretch)",
+      "nameTe": "రోడ్డు పక్కన రిటైనింగ్ వాల్ (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 111,
+      "code": "R111",
+      "category": "Road",
+      "nameEn": "SC/ST Colony Internal Road (Phase-I Main Stretch)",
+      "nameTe": "ఎస్సీ/ఎస్టీ కాలనీ అంతర్గత రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 112,
+      "code": "R112",
+      "category": "Road",
+      "nameEn": "BC Colony Internal Road (Phase-I Main Stretch)",
+      "nameTe": "బీసీ కాలనీ అంతర్గత రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 113,
+      "code": "R113",
+      "category": "Road",
+      "nameEn": "Agricultural Field Road (Phase-I Main Stretch)",
+      "nameTe": "వ్యవసాయ పొలాల రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 114,
+      "code": "R114",
+      "category": "Road",
+      "nameEn": "Inter-Village Connecting Road (Phase-I Main Stretch)",
+      "nameTe": "గ్రామాల అనుసంధాన రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 115,
+      "code": "R115",
+      "category": "Road",
+      "nameEn": "Hamlet Connectivity Road (Phase-I Main Stretch)",
+      "nameTe": "తండా/గూడెం అనుసంధాన రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 116,
+      "code": "R116",
+      "category": "Road",
+      "nameEn": "School Approach Path (Phase-I Main Stretch)",
+      "nameTe": "పాఠశాల అప్రోచ్ రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 117,
+      "code": "R117",
+      "category": "Road",
+      "nameEn": "Anganwadi Access Path (Phase-I Main Stretch)",
+      "nameTe": "అంగన్‌వాడీ అప్రోచ్ రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 118,
+      "code": "R118",
+      "category": "Road",
+      "nameEn": "Graveyard Approach Road (Phase-I Main Stretch)",
+      "nameTe": "శ్మశాన వాటిక అప్రోచ్ రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 119,
+      "code": "R119",
+      "category": "Road",
+      "nameEn": "Panchayat Office Lane (Phase-I Main Stretch)",
+      "nameTe": "పంచాయతీ కార్యాలయ రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 120,
+      "code": "R120",
+      "category": "Road",
+      "nameEn": "Drinking Water Tank Path (Phase-I Main Stretch)",
+      "nameTe": "తాగునీటి ట్యాంకు రోడ్డు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 121,
+      "code": "R121",
+      "category": "Road",
+      "nameEn": "Storm Water Drain Repair (Phase-I Main Stretch)",
+      "nameTe": "వర్షపు నీటి కాలువ మరమ్మత్తు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 122,
+      "code": "R122",
+      "category": "Road",
+      "nameEn": "Roadside Slope Protection (Phase-I Main Stretch)",
+      "nameTe": "రోడ్డు వాలు రక్షణ పని (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 123,
+      "code": "R123",
+      "category": "Road",
+      "nameEn": "Metal Road Patching (Phase-I Main Stretch)",
+      "nameTe": "మెటల్ రోడ్డు మరమ్మత్తు (దశ-1 ప్రధాన భాగం)"
+    },
+    {
+      "id": 124,
+      "code": "R124",
+      "category": "Road",
+      "nameEn": "Gravel Road Formation (Phase-II Extension)",
+      "nameTe": "గ్రావెల్ రోడ్డు నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 125,
+      "code": "R125",
+      "category": "Road",
+      "nameEn": "CC Road Laying (Phase-II Extension)",
+      "nameTe": "సీసీ రోడ్డు నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 126,
+      "code": "R126",
+      "category": "Road",
+      "nameEn": "WBM Road Laying (Phase-II Extension)",
+      "nameTe": "డబ్ల్యూబీఎం రోడ్డు నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 127,
+      "code": "R127",
+      "category": "Road",
+      "nameEn": "Earthen Approach Road (Phase-II Extension)",
+      "nameTe": "మట్టి అప్రోచ్ రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 128,
+      "code": "R128",
+      "category": "Road",
+      "nameEn": "BT Road Shoulder Repair (Phase-II Extension)",
+      "nameTe": "బీటీ రోడ్డు భుజాల మరమ్మత్తు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 129,
+      "code": "R129",
+      "category": "Road",
+      "nameEn": "Side Drain Construction (Phase-II Extension)",
+      "nameTe": "సైడ్ డ్రైన్ నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 130,
+      "code": "R130",
+      "category": "Road",
+      "nameEn": "Box Culvert Construction (Phase-II Extension)",
+      "nameTe": "బాక్స్ కల్వర్ట్ నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 131,
+      "code": "R131",
+      "category": "Road",
+      "nameEn": "Pipe Culvert Installation (Phase-II Extension)",
+      "nameTe": "పైపు కల్వర్ట్ ఏర్పాటు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 132,
+      "code": "R132",
+      "category": "Road",
+      "nameEn": "Causeway Construction (Phase-II Extension)",
+      "nameTe": "కాజ్‌వే నిర్మాణం (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 133,
+      "code": "R133",
+      "category": "Road",
+      "nameEn": "Retaining Wall Along Road (Phase-II Extension)",
+      "nameTe": "రోడ్డు పక్కన రిటైనింగ్ వాల్ (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 134,
+      "code": "R134",
+      "category": "Road",
+      "nameEn": "SC/ST Colony Internal Road (Phase-II Extension)",
+      "nameTe": "ఎస్సీ/ఎస్టీ కాలనీ అంతర్గత రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 135,
+      "code": "R135",
+      "category": "Road",
+      "nameEn": "BC Colony Internal Road (Phase-II Extension)",
+      "nameTe": "బీసీ కాలనీ అంతర్గత రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 136,
+      "code": "R136",
+      "category": "Road",
+      "nameEn": "Agricultural Field Road (Phase-II Extension)",
+      "nameTe": "వ్యవసాయ పొలాల రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 137,
+      "code": "R137",
+      "category": "Road",
+      "nameEn": "Inter-Village Connecting Road (Phase-II Extension)",
+      "nameTe": "గ్రామాల అనుసంధాన రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 138,
+      "code": "R138",
+      "category": "Road",
+      "nameEn": "Hamlet Connectivity Road (Phase-II Extension)",
+      "nameTe": "తండా/గూడెం అనుసంధాన రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 139,
+      "code": "R139",
+      "category": "Road",
+      "nameEn": "School Approach Path (Phase-II Extension)",
+      "nameTe": "పాఠశాల అప్రోచ్ రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 140,
+      "code": "R140",
+      "category": "Road",
+      "nameEn": "Anganwadi Access Path (Phase-II Extension)",
+      "nameTe": "అంగన్‌వాడీ అప్రోచ్ రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 141,
+      "code": "R141",
+      "category": "Road",
+      "nameEn": "Graveyard Approach Road (Phase-II Extension)",
+      "nameTe": "శ్మశాన వాటిక అప్రోచ్ రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 142,
+      "code": "R142",
+      "category": "Road",
+      "nameEn": "Panchayat Office Lane (Phase-II Extension)",
+      "nameTe": "పంచాయతీ కార్యాలయ రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 143,
+      "code": "R143",
+      "category": "Road",
+      "nameEn": "Drinking Water Tank Path (Phase-II Extension)",
+      "nameTe": "తాగునీటి ట్యాంకు రోడ్డు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 144,
+      "code": "R144",
+      "category": "Road",
+      "nameEn": "Storm Water Drain Repair (Phase-II Extension)",
+      "nameTe": "వర్షపు నీటి కాలువ మరమ్మత్తు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 145,
+      "code": "R145",
+      "category": "Road",
+      "nameEn": "Roadside Slope Protection (Phase-II Extension)",
+      "nameTe": "రోడ్డు వాలు రక్షణ పని (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 146,
+      "code": "R146",
+      "category": "Road",
+      "nameEn": "Metal Road Patching (Phase-II Extension)",
+      "nameTe": "మెటల్ రోడ్డు మరమ్మత్తు (దశ-2 విస్తరణ)"
+    },
+    {
+      "id": 147,
+      "code": "R147",
+      "category": "Road",
+      "nameEn": "Gravel Road Formation (Link Corridor)",
+      "nameTe": "గ్రావెల్ రోడ్డు నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 148,
+      "code": "R148",
+      "category": "Road",
+      "nameEn": "CC Road Laying (Link Corridor)",
+      "nameTe": "సీసీ రోడ్డు నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 149,
+      "code": "R149",
+      "category": "Road",
+      "nameEn": "WBM Road Laying (Link Corridor)",
+      "nameTe": "డబ్ల్యూబీఎం రోడ్డు నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 150,
+      "code": "R150",
+      "category": "Road",
+      "nameEn": "Earthen Approach Road (Link Corridor)",
+      "nameTe": "మట్టి అప్రోచ్ రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 151,
+      "code": "R151",
+      "category": "Road",
+      "nameEn": "BT Road Shoulder Repair (Link Corridor)",
+      "nameTe": "బీటీ రోడ్డు భుజాల మరమ్మత్తు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 152,
+      "code": "R152",
+      "category": "Road",
+      "nameEn": "Side Drain Construction (Link Corridor)",
+      "nameTe": "సైడ్ డ్రైన్ నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 153,
+      "code": "R153",
+      "category": "Road",
+      "nameEn": "Box Culvert Construction (Link Corridor)",
+      "nameTe": "బాక్స్ కల్వర్ట్ నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 154,
+      "code": "R154",
+      "category": "Road",
+      "nameEn": "Pipe Culvert Installation (Link Corridor)",
+      "nameTe": "పైపు కల్వర్ట్ ఏర్పాటు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 155,
+      "code": "R155",
+      "category": "Road",
+      "nameEn": "Causeway Construction (Link Corridor)",
+      "nameTe": "కాజ్‌వే నిర్మాణం (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 156,
+      "code": "R156",
+      "category": "Road",
+      "nameEn": "Retaining Wall Along Road (Link Corridor)",
+      "nameTe": "రోడ్డు పక్కన రిటైనింగ్ వాల్ (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 157,
+      "code": "R157",
+      "category": "Road",
+      "nameEn": "SC/ST Colony Internal Road (Link Corridor)",
+      "nameTe": "ఎస్సీ/ఎస్టీ కాలనీ అంతర్గత రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 158,
+      "code": "R158",
+      "category": "Road",
+      "nameEn": "BC Colony Internal Road (Link Corridor)",
+      "nameTe": "బీసీ కాలనీ అంతర్గత రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 159,
+      "code": "R159",
+      "category": "Road",
+      "nameEn": "Agricultural Field Road (Link Corridor)",
+      "nameTe": "వ్యవసాయ పొలాల రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 160,
+      "code": "R160",
+      "category": "Road",
+      "nameEn": "Inter-Village Connecting Road (Link Corridor)",
+      "nameTe": "గ్రామాల అనుసంధాన రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 161,
+      "code": "R161",
+      "category": "Road",
+      "nameEn": "Hamlet Connectivity Road (Link Corridor)",
+      "nameTe": "తండా/గూడెం అనుసంధాన రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 162,
+      "code": "R162",
+      "category": "Road",
+      "nameEn": "School Approach Path (Link Corridor)",
+      "nameTe": "పాఠశాల అప్రోచ్ రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 163,
+      "code": "R163",
+      "category": "Road",
+      "nameEn": "Anganwadi Access Path (Link Corridor)",
+      "nameTe": "అంగన్‌వాడీ అప్రోచ్ రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 164,
+      "code": "R164",
+      "category": "Road",
+      "nameEn": "Graveyard Approach Road (Link Corridor)",
+      "nameTe": "శ్మశాన వాటిక అప్రోచ్ రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 165,
+      "code": "R165",
+      "category": "Road",
+      "nameEn": "Panchayat Office Lane (Link Corridor)",
+      "nameTe": "పంచాయతీ కార్యాలయ రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 166,
+      "code": "R166",
+      "category": "Road",
+      "nameEn": "Drinking Water Tank Path (Link Corridor)",
+      "nameTe": "తాగునీటి ట్యాంకు రోడ్డు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 167,
+      "code": "R167",
+      "category": "Road",
+      "nameEn": "Storm Water Drain Repair (Link Corridor)",
+      "nameTe": "వర్షపు నీటి కాలువ మరమ్మత్తు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 168,
+      "code": "R168",
+      "category": "Road",
+      "nameEn": "Roadside Slope Protection (Link Corridor)",
+      "nameTe": "రోడ్డు వాలు రక్షణ పని (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 169,
+      "code": "R169",
+      "category": "Road",
+      "nameEn": "Metal Road Patching (Link Corridor)",
+      "nameTe": "మెటల్ రోడ్డు మరమ్మత్తు (అనుసంధాన మార్గం)"
+    },
+    {
+      "id": 170,
+      "code": "R170",
+      "category": "Road",
+      "nameEn": "Gravel Road Formation (Drainage & Strengthening)",
+      "nameTe": "గ్రావెల్ రోడ్డు నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 171,
+      "code": "R171",
+      "category": "Road",
+      "nameEn": "CC Road Laying (Drainage & Strengthening)",
+      "nameTe": "సీసీ రోడ్డు నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 172,
+      "code": "R172",
+      "category": "Road",
+      "nameEn": "WBM Road Laying (Drainage & Strengthening)",
+      "nameTe": "డబ్ల్యూబీఎం రోడ్డు నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 173,
+      "code": "R173",
+      "category": "Road",
+      "nameEn": "Earthen Approach Road (Drainage & Strengthening)",
+      "nameTe": "మట్టి అప్రోచ్ రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 174,
+      "code": "R174",
+      "category": "Road",
+      "nameEn": "BT Road Shoulder Repair (Drainage & Strengthening)",
+      "nameTe": "బీటీ రోడ్డు భుజాల మరమ్మత్తు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 175,
+      "code": "R175",
+      "category": "Road",
+      "nameEn": "Side Drain Construction (Drainage & Strengthening)",
+      "nameTe": "సైడ్ డ్రైన్ నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 176,
+      "code": "R176",
+      "category": "Road",
+      "nameEn": "Box Culvert Construction (Drainage & Strengthening)",
+      "nameTe": "బాక్స్ కల్వర్ట్ నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 177,
+      "code": "R177",
+      "category": "Road",
+      "nameEn": "Pipe Culvert Installation (Drainage & Strengthening)",
+      "nameTe": "పైపు కల్వర్ట్ ఏర్పాటు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 178,
+      "code": "R178",
+      "category": "Road",
+      "nameEn": "Causeway Construction (Drainage & Strengthening)",
+      "nameTe": "కాజ్‌వే నిర్మాణం (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 179,
+      "code": "R179",
+      "category": "Road",
+      "nameEn": "Retaining Wall Along Road (Drainage & Strengthening)",
+      "nameTe": "రోడ్డు పక్కన రిటైనింగ్ వాల్ (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 180,
+      "code": "R180",
+      "category": "Road",
+      "nameEn": "SC/ST Colony Internal Road (Drainage & Strengthening)",
+      "nameTe": "ఎస్సీ/ఎస్టీ కాలనీ అంతర్గత రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 181,
+      "code": "R181",
+      "category": "Road",
+      "nameEn": "BC Colony Internal Road (Drainage & Strengthening)",
+      "nameTe": "బీసీ కాలనీ అంతర్గత రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 182,
+      "code": "R182",
+      "category": "Road",
+      "nameEn": "Agricultural Field Road (Drainage & Strengthening)",
+      "nameTe": "వ్యవసాయ పొలాల రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 183,
+      "code": "R183",
+      "category": "Road",
+      "nameEn": "Inter-Village Connecting Road (Drainage & Strengthening)",
+      "nameTe": "గ్రామాల అనుసంధాన రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 184,
+      "code": "R184",
+      "category": "Road",
+      "nameEn": "Hamlet Connectivity Road (Drainage & Strengthening)",
+      "nameTe": "తండా/గూడెం అనుసంధాన రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 185,
+      "code": "R185",
+      "category": "Road",
+      "nameEn": "School Approach Path (Drainage & Strengthening)",
+      "nameTe": "పాఠశాల అప్రోచ్ రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 186,
+      "code": "R186",
+      "category": "Road",
+      "nameEn": "Anganwadi Access Path (Drainage & Strengthening)",
+      "nameTe": "అంగన్‌వాడీ అప్రోచ్ రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 187,
+      "code": "R187",
+      "category": "Road",
+      "nameEn": "Graveyard Approach Road (Drainage & Strengthening)",
+      "nameTe": "శ్మశాన వాటిక అప్రోచ్ రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 188,
+      "code": "R188",
+      "category": "Road",
+      "nameEn": "Panchayat Office Lane (Drainage & Strengthening)",
+      "nameTe": "పంచాయతీ కార్యాలయ రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 189,
+      "code": "R189",
+      "category": "Road",
+      "nameEn": "Drinking Water Tank Path (Drainage & Strengthening)",
+      "nameTe": "తాగునీటి ట్యాంకు రోడ్డు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 190,
+      "code": "R190",
+      "category": "Road",
+      "nameEn": "Storm Water Drain Repair (Drainage & Strengthening)",
+      "nameTe": "వర్షపు నీటి కాలువ మరమ్మత్తు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 191,
+      "code": "R191",
+      "category": "Road",
+      "nameEn": "Roadside Slope Protection (Drainage & Strengthening)",
+      "nameTe": "రోడ్డు వాలు రక్షణ పని (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 192,
+      "code": "R192",
+      "category": "Road",
+      "nameEn": "Metal Road Patching (Drainage & Strengthening)",
+      "nameTe": "మెటల్ రోడ్డు మరమ్మత్తు (డ్రైనేజీ & బలోపేతం)"
+    },
+    {
+      "id": 193,
+      "code": "P193",
+      "category": "Pond",
+      "nameEn": "Farm Pond Excavation (North-East Basin)",
+      "nameTe": "ఫామ్ పాండ్ (పంట కుంట) తవ్వకం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 194,
+      "code": "P194",
+      "category": "Pond",
+      "nameEn": "Minor Irrigation Tank Desilting (North-East Basin)",
+      "nameTe": "చిన్న నీటిపారుదల చెరువు పూడికతీత (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 195,
+      "code": "P195",
+      "category": "Pond",
+      "nameEn": "Village Tank Bund Strengthening (North-East Basin)",
+      "nameTe": "గ్రామ చెరువు కట్ట బలోపేతం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 196,
+      "code": "P196",
+      "category": "Pond",
+      "nameEn": "Sluice Gate Repair (North-East Basin)",
+      "nameTe": "తూము మరమ్మత్తు పని (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 197,
+      "code": "P197",
+      "category": "Pond",
+      "nameEn": "Surplus Weir Repair (North-East Basin)",
+      "nameTe": "మత్తడి మరమ్మత్తు పని (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 198,
+      "code": "P198",
+      "category": "Pond",
+      "nameEn": "Tank Foreshore Trenching (North-East Basin)",
+      "nameTe": "చెరువు ఎగువ కందకాల తవ్వకం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 199,
+      "code": "P199",
+      "category": "Pond",
+      "nameEn": "Inlet Channel Clearance (North-East Basin)",
+      "nameTe": "ఇన్‌లెట్ ఛానల్ శుభ్రం చేయడం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 200,
+      "code": "P200",
+      "category": "Pond",
+      "nameEn": "Outlet Channel Widening (North-East Basin)",
+      "nameTe": "అవుట్‌లెట్ ఛానల్ వెడల్పు పని (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 201,
+      "code": "P201",
+      "category": "Pond",
+      "nameEn": "Fisheries Pond Development (North-East Basin)",
+      "nameTe": "చేపల చెరువు అభివృద్ధి (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 202,
+      "code": "P202",
+      "category": "Pond",
+      "nameEn": "Cattle Drinking Pond (North-East Basin)",
+      "nameTe": "పశువుల తాగునీటి కుంట (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 203,
+      "code": "P203",
+      "category": "Pond",
+      "nameEn": "Amrit Sarovar Excavation (North-East Basin)",
+      "nameTe": "అమృత్ సరోవర్ తవ్వకం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 204,
+      "code": "P204",
+      "category": "Pond",
+      "nameEn": "Kunta Desilting Work (North-East Basin)",
+      "nameTe": "కుంట పూడికతీత పని (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 205,
+      "code": "P205",
+      "category": "Pond",
+      "nameEn": "Tank Embankment Pitching (North-East Basin)",
+      "nameTe": "చెరువు కట్ట రాతి పిచ్చింగ్ (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 206,
+      "code": "P206",
+      "category": "Pond",
+      "nameEn": "Silt Application to Farmlands (North-East Basin)",
+      "nameTe": "చెరువు ఒండ్రు మట్టి రవాణా (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 207,
+      "code": "P207",
+      "category": "Pond",
+      "nameEn": "Pond Inlet Silt Trap (North-East Basin)",
+      "nameTe": "కుంట పూడిక నిరోధక ట్రాప్ (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 208,
+      "code": "P208",
+      "category": "Pond",
+      "nameEn": "Bathing Ghat Steps Construction (North-East Basin)",
+      "nameTe": "చెరువు ఘాట్ మెట్ల నిర్మాణం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 209,
+      "code": "P209",
+      "category": "Pond",
+      "nameEn": "Pond Bank Stabilization (North-East Basin)",
+      "nameTe": "కుంట గట్టు స్థిరీకరణ (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 210,
+      "code": "P210",
+      "category": "Pond",
+      "nameEn": "Check-Pond Series Linking (North-East Basin)",
+      "nameTe": "చెరువుల అనుసంధాన పని (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 211,
+      "code": "P211",
+      "category": "Pond",
+      "nameEn": "Community Water Body Revival (North-East Basin)",
+      "nameTe": "కమ్యూనిటీ నీటి వనరుల పునరుద్ధరణ (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 212,
+      "code": "P212",
+      "category": "Pond",
+      "nameEn": "Deepening of Drying Tank (North-East Basin)",
+      "nameTe": "ఎండిన చెరువు లోతు పెంపు (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 213,
+      "code": "P213",
+      "category": "Pond",
+      "nameEn": "Revetment Wall for Tank (North-East Basin)",
+      "nameTe": "చెరువు రక్షణ గోడ నిర్మాణం (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 214,
+      "code": "P214",
+      "category": "Pond",
+      "nameEn": "Weed & Prosopis Clearance (North-East Basin)",
+      "nameTe": "చెరువులో కలుపు తొలగింపు (ఈశాన్య భాగం)"
+    },
+    {
+      "id": 215,
+      "code": "P215",
+      "category": "Pond",
+      "nameEn": "Farm Pond Excavation (South-West Basin)",
+      "nameTe": "ఫామ్ పాండ్ (పంట కుంట) తవ్వకం (నైరుతి భాగం)"
+    },
+    {
+      "id": 216,
+      "code": "P216",
+      "category": "Pond",
+      "nameEn": "Minor Irrigation Tank Desilting (South-West Basin)",
+      "nameTe": "చిన్న నీటిపారుదల చెరువు పూడికతీత (నైరుతి భాగం)"
+    },
+    {
+      "id": 217,
+      "code": "P217",
+      "category": "Pond",
+      "nameEn": "Village Tank Bund Strengthening (South-West Basin)",
+      "nameTe": "గ్రామ చెరువు కట్ట బలోపేతం (నైరుతి భాగం)"
+    },
+    {
+      "id": 218,
+      "code": "P218",
+      "category": "Pond",
+      "nameEn": "Sluice Gate Repair (South-West Basin)",
+      "nameTe": "తూము మరమ్మత్తు పని (నైరుతి భాగం)"
+    },
+    {
+      "id": 219,
+      "code": "P219",
+      "category": "Pond",
+      "nameEn": "Surplus Weir Repair (South-West Basin)",
+      "nameTe": "మత్తడి మరమ్మత్తు పని (నైరుతి భాగం)"
+    },
+    {
+      "id": 220,
+      "code": "P220",
+      "category": "Pond",
+      "nameEn": "Tank Foreshore Trenching (South-West Basin)",
+      "nameTe": "చెరువు ఎగువ కందకాల తవ్వకం (నైరుతి భాగం)"
+    },
+    {
+      "id": 221,
+      "code": "P221",
+      "category": "Pond",
+      "nameEn": "Inlet Channel Clearance (South-West Basin)",
+      "nameTe": "ఇన్‌లెట్ ఛానల్ శుభ్రం చేయడం (నైరుతి భాగం)"
+    },
+    {
+      "id": 222,
+      "code": "P222",
+      "category": "Pond",
+      "nameEn": "Outlet Channel Widening (South-West Basin)",
+      "nameTe": "అవుట్‌లెట్ ఛానల్ వెడల్పు పని (నైరుతి భాగం)"
+    },
+    {
+      "id": 223,
+      "code": "P223",
+      "category": "Pond",
+      "nameEn": "Fisheries Pond Development (South-West Basin)",
+      "nameTe": "చేపల చెరువు అభివృద్ధి (నైరుతి భాగం)"
+    },
+    {
+      "id": 224,
+      "code": "P224",
+      "category": "Pond",
+      "nameEn": "Cattle Drinking Pond (South-West Basin)",
+      "nameTe": "పశువుల తాగునీటి కుంట (నైరుతి భాగం)"
+    },
+    {
+      "id": 225,
+      "code": "P225",
+      "category": "Pond",
+      "nameEn": "Amrit Sarovar Excavation (South-West Basin)",
+      "nameTe": "అమృత్ సరోవర్ తవ్వకం (నైరుతి భాగం)"
+    },
+    {
+      "id": 226,
+      "code": "P226",
+      "category": "Pond",
+      "nameEn": "Kunta Desilting Work (South-West Basin)",
+      "nameTe": "కుంట పూడికతీత పని (నైరుతి భాగం)"
+    },
+    {
+      "id": 227,
+      "code": "P227",
+      "category": "Pond",
+      "nameEn": "Tank Embankment Pitching (South-West Basin)",
+      "nameTe": "చెరువు కట్ట రాతి పిచ్చింగ్ (నైరుతి భాగం)"
+    },
+    {
+      "id": 228,
+      "code": "P228",
+      "category": "Pond",
+      "nameEn": "Silt Application to Farmlands (South-West Basin)",
+      "nameTe": "చెరువు ఒండ్రు మట్టి రవాణా (నైరుతి భాగం)"
+    },
+    {
+      "id": 229,
+      "code": "P229",
+      "category": "Pond",
+      "nameEn": "Pond Inlet Silt Trap (South-West Basin)",
+      "nameTe": "కుంట పూడిక నిరోధక ట్రాప్ (నైరుతి భాగం)"
+    },
+    {
+      "id": 230,
+      "code": "P230",
+      "category": "Pond",
+      "nameEn": "Bathing Ghat Steps Construction (South-West Basin)",
+      "nameTe": "చెరువు ఘాట్ మెట్ల నిర్మాణం (నైరుతి భాగం)"
+    },
+    {
+      "id": 231,
+      "code": "P231",
+      "category": "Pond",
+      "nameEn": "Pond Bank Stabilization (South-West Basin)",
+      "nameTe": "కుంట గట్టు స్థిరీకరణ (నైరుతి భాగం)"
+    },
+    {
+      "id": 232,
+      "code": "P232",
+      "category": "Pond",
+      "nameEn": "Check-Pond Series Linking (South-West Basin)",
+      "nameTe": "చెరువుల అనుసంధాన పని (నైరుతి భాగం)"
+    },
+    {
+      "id": 233,
+      "code": "P233",
+      "category": "Pond",
+      "nameEn": "Community Water Body Revival (South-West Basin)",
+      "nameTe": "కమ్యూనిటీ నీటి వనరుల పునరుద్ధరణ (నైరుతి భాగం)"
+    },
+    {
+      "id": 234,
+      "code": "P234",
+      "category": "Pond",
+      "nameEn": "Deepening of Drying Tank (South-West Basin)",
+      "nameTe": "ఎండిన చెరువు లోతు పెంపు (నైరుతి భాగం)"
+    },
+    {
+      "id": 235,
+      "code": "P235",
+      "category": "Pond",
+      "nameEn": "Revetment Wall for Tank (South-West Basin)",
+      "nameTe": "చెరువు రక్షణ గోడ నిర్మాణం (నైరుతి భాగం)"
+    },
+    {
+      "id": 236,
+      "code": "P236",
+      "category": "Pond",
+      "nameEn": "Weed & Prosopis Clearance (South-West Basin)",
+      "nameTe": "చెరువులో కలుపు తొలగింపు (నైరుతి భాగం)"
+    },
+    {
+      "id": 237,
+      "code": "P237",
+      "category": "Pond",
+      "nameEn": "Farm Pond Excavation (Embankment & Bund)",
+      "nameTe": "ఫామ్ పాండ్ (పంట కుంట) తవ్వకం (కట్ట భాగం)"
+    },
+    {
+      "id": 238,
+      "code": "P238",
+      "category": "Pond",
+      "nameEn": "Minor Irrigation Tank Desilting (Embankment & Bund)",
+      "nameTe": "చిన్న నీటిపారుదల చెరువు పూడికతీత (కట్ట భాగం)"
+    },
+    {
+      "id": 239,
+      "code": "P239",
+      "category": "Pond",
+      "nameEn": "Village Tank Bund Strengthening (Embankment & Bund)",
+      "nameTe": "గ్రామ చెరువు కట్ట బలోపేతం (కట్ట భాగం)"
+    },
+    {
+      "id": 240,
+      "code": "P240",
+      "category": "Pond",
+      "nameEn": "Sluice Gate Repair (Embankment & Bund)",
+      "nameTe": "తూము మరమ్మత్తు పని (కట్ట భాగం)"
+    },
+    {
+      "id": 241,
+      "code": "P241",
+      "category": "Pond",
+      "nameEn": "Surplus Weir Repair (Embankment & Bund)",
+      "nameTe": "మత్తడి మరమ్మత్తు పని (కట్ట భాగం)"
+    },
+    {
+      "id": 242,
+      "code": "P242",
+      "category": "Pond",
+      "nameEn": "Tank Foreshore Trenching (Embankment & Bund)",
+      "nameTe": "చెరువు ఎగువ కందకాల తవ్వకం (కట్ట భాగం)"
+    },
+    {
+      "id": 243,
+      "code": "P243",
+      "category": "Pond",
+      "nameEn": "Inlet Channel Clearance (Embankment & Bund)",
+      "nameTe": "ఇన్‌లెట్ ఛానల్ శుభ్రం చేయడం (కట్ట భాగం)"
+    },
+    {
+      "id": 244,
+      "code": "P244",
+      "category": "Pond",
+      "nameEn": "Outlet Channel Widening (Embankment & Bund)",
+      "nameTe": "అవుట్‌లెట్ ఛానల్ వెడల్పు పని (కట్ట భాగం)"
+    },
+    {
+      "id": 245,
+      "code": "P245",
+      "category": "Pond",
+      "nameEn": "Fisheries Pond Development (Embankment & Bund)",
+      "nameTe": "చేపల చెరువు అభివృద్ధి (కట్ట భాగం)"
+    },
+    {
+      "id": 246,
+      "code": "P246",
+      "category": "Pond",
+      "nameEn": "Cattle Drinking Pond (Embankment & Bund)",
+      "nameTe": "పశువుల తాగునీటి కుంట (కట్ట భాగం)"
+    },
+    {
+      "id": 247,
+      "code": "P247",
+      "category": "Pond",
+      "nameEn": "Amrit Sarovar Excavation (Embankment & Bund)",
+      "nameTe": "అమృత్ సరోవర్ తవ్వకం (కట్ట భాగం)"
+    },
+    {
+      "id": 248,
+      "code": "P248",
+      "category": "Pond",
+      "nameEn": "Kunta Desilting Work (Embankment & Bund)",
+      "nameTe": "కుంట పూడికతీత పని (కట్ట భాగం)"
+    },
+    {
+      "id": 249,
+      "code": "P249",
+      "category": "Pond",
+      "nameEn": "Tank Embankment Pitching (Embankment & Bund)",
+      "nameTe": "చెరువు కట్ట రాతి పిచ్చింగ్ (కట్ట భాగం)"
+    },
+    {
+      "id": 250,
+      "code": "P250",
+      "category": "Pond",
+      "nameEn": "Silt Application to Farmlands (Embankment & Bund)",
+      "nameTe": "చెరువు ఒండ్రు మట్టి రవాణా (కట్ట భాగం)"
+    },
+    {
+      "id": 251,
+      "code": "P251",
+      "category": "Pond",
+      "nameEn": "Pond Inlet Silt Trap (Embankment & Bund)",
+      "nameTe": "కుంట పూడిక నిరోధక ట్రాప్ (కట్ట భాగం)"
+    },
+    {
+      "id": 252,
+      "code": "P252",
+      "category": "Pond",
+      "nameEn": "Bathing Ghat Steps Construction (Embankment & Bund)",
+      "nameTe": "చెరువు ఘాట్ మెట్ల నిర్మాణం (కట్ట భాగం)"
+    },
+    {
+      "id": 253,
+      "code": "P253",
+      "category": "Pond",
+      "nameEn": "Pond Bank Stabilization (Embankment & Bund)",
+      "nameTe": "కుంట గట్టు స్థిరీకరణ (కట్ట భాగం)"
+    },
+    {
+      "id": 254,
+      "code": "P254",
+      "category": "Pond",
+      "nameEn": "Check-Pond Series Linking (Embankment & Bund)",
+      "nameTe": "చెరువుల అనుసంధాన పని (కట్ట భాగం)"
+    },
+    {
+      "id": 255,
+      "code": "P255",
+      "category": "Pond",
+      "nameEn": "Community Water Body Revival (Embankment & Bund)",
+      "nameTe": "కమ్యూనిటీ నీటి వనరుల పునరుద్ధరణ (కట్ట భాగం)"
+    },
+    {
+      "id": 256,
+      "code": "P256",
+      "category": "Pond",
+      "nameEn": "Deepening of Drying Tank (Embankment & Bund)",
+      "nameTe": "ఎండిన చెరువు లోతు పెంపు (కట్ట భాగం)"
+    },
+    {
+      "id": 257,
+      "code": "P257",
+      "category": "Pond",
+      "nameEn": "Revetment Wall for Tank (Embankment & Bund)",
+      "nameTe": "చెరువు రక్షణ గోడ నిర్మాణం (కట్ట భాగం)"
+    },
+    {
+      "id": 258,
+      "code": "P258",
+      "category": "Pond",
+      "nameEn": "Weed & Prosopis Clearance (Embankment & Bund)",
+      "nameTe": "చెరువులో కలుపు తొలగింపు (కట్ట భాగం)"
+    },
+    {
+      "id": 259,
+      "code": "P259",
+      "category": "Pond",
+      "nameEn": "Farm Pond Excavation (Catchment Feeder Zone)",
+      "nameTe": "ఫామ్ పాండ్ (పంట కుంట) తవ్వకం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 260,
+      "code": "P260",
+      "category": "Pond",
+      "nameEn": "Minor Irrigation Tank Desilting (Catchment Feeder Zone)",
+      "nameTe": "చిన్న నీటిపారుదల చెరువు పూడికతీత (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 261,
+      "code": "P261",
+      "category": "Pond",
+      "nameEn": "Village Tank Bund Strengthening (Catchment Feeder Zone)",
+      "nameTe": "గ్రామ చెరువు కట్ట బలోపేతం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 262,
+      "code": "P262",
+      "category": "Pond",
+      "nameEn": "Sluice Gate Repair (Catchment Feeder Zone)",
+      "nameTe": "తూము మరమ్మత్తు పని (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 263,
+      "code": "P263",
+      "category": "Pond",
+      "nameEn": "Surplus Weir Repair (Catchment Feeder Zone)",
+      "nameTe": "మత్తడి మరమ్మత్తు పని (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 264,
+      "code": "P264",
+      "category": "Pond",
+      "nameEn": "Tank Foreshore Trenching (Catchment Feeder Zone)",
+      "nameTe": "చెరువు ఎగువ కందకాల తవ్వకం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 265,
+      "code": "P265",
+      "category": "Pond",
+      "nameEn": "Inlet Channel Clearance (Catchment Feeder Zone)",
+      "nameTe": "ఇన్‌లెట్ ఛానల్ శుభ్రం చేయడం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 266,
+      "code": "P266",
+      "category": "Pond",
+      "nameEn": "Outlet Channel Widening (Catchment Feeder Zone)",
+      "nameTe": "అవుట్‌లెట్ ఛానల్ వెడల్పు పని (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 267,
+      "code": "P267",
+      "category": "Pond",
+      "nameEn": "Fisheries Pond Development (Catchment Feeder Zone)",
+      "nameTe": "చేపల చెరువు అభివృద్ధి (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 268,
+      "code": "P268",
+      "category": "Pond",
+      "nameEn": "Cattle Drinking Pond (Catchment Feeder Zone)",
+      "nameTe": "పశువుల తాగునీటి కుంట (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 269,
+      "code": "P269",
+      "category": "Pond",
+      "nameEn": "Amrit Sarovar Excavation (Catchment Feeder Zone)",
+      "nameTe": "అమృత్ సరోవర్ తవ్వకం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 270,
+      "code": "P270",
+      "category": "Pond",
+      "nameEn": "Kunta Desilting Work (Catchment Feeder Zone)",
+      "nameTe": "కుంట పూడికతీత పని (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 271,
+      "code": "P271",
+      "category": "Pond",
+      "nameEn": "Tank Embankment Pitching (Catchment Feeder Zone)",
+      "nameTe": "చెరువు కట్ట రాతి పిచ్చింగ్ (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 272,
+      "code": "P272",
+      "category": "Pond",
+      "nameEn": "Silt Application to Farmlands (Catchment Feeder Zone)",
+      "nameTe": "చెరువు ఒండ్రు మట్టి రవాణా (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 273,
+      "code": "P273",
+      "category": "Pond",
+      "nameEn": "Pond Inlet Silt Trap (Catchment Feeder Zone)",
+      "nameTe": "కుంట పూడిక నిరోధక ట్రాప్ (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 274,
+      "code": "P274",
+      "category": "Pond",
+      "nameEn": "Bathing Ghat Steps Construction (Catchment Feeder Zone)",
+      "nameTe": "చెరువు ఘాట్ మెట్ల నిర్మాణం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 275,
+      "code": "P275",
+      "category": "Pond",
+      "nameEn": "Pond Bank Stabilization (Catchment Feeder Zone)",
+      "nameTe": "కుంట గట్టు స్థిరీకరణ (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 276,
+      "code": "P276",
+      "category": "Pond",
+      "nameEn": "Check-Pond Series Linking (Catchment Feeder Zone)",
+      "nameTe": "చెరువుల అనుసంధాన పని (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 277,
+      "code": "P277",
+      "category": "Pond",
+      "nameEn": "Community Water Body Revival (Catchment Feeder Zone)",
+      "nameTe": "కమ్యూనిటీ నీటి వనరుల పునరుద్ధరణ (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 278,
+      "code": "P278",
+      "category": "Pond",
+      "nameEn": "Deepening of Drying Tank (Catchment Feeder Zone)",
+      "nameTe": "ఎండిన చెరువు లోతు పెంపు (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 279,
+      "code": "P279",
+      "category": "Pond",
+      "nameEn": "Revetment Wall for Tank (Catchment Feeder Zone)",
+      "nameTe": "చెరువు రక్షణ గోడ నిర్మాణం (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 280,
+      "code": "P280",
+      "category": "Pond",
+      "nameEn": "Weed & Prosopis Clearance (Catchment Feeder Zone)",
+      "nameTe": "చెరువులో కలుపు తొలగింపు (నీటి రాక ప్రాంతం)"
+    },
+    {
+      "id": 281,
+      "code": "P281",
+      "category": "Plantation",
+      "nameEn": "Avenue Plantation (Pit Digging & Preparation)",
+      "nameTe": "రహదారి పక్కన మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 282,
+      "code": "P282",
+      "category": "Plantation",
+      "nameEn": "Block Plantation on Govt Land (Pit Digging & Preparation)",
+      "nameTe": "ప్రభుత్వ భూమిలో బ్లాక్ ప్లాంటేషన్ (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 283,
+      "code": "P283",
+      "category": "Plantation",
+      "nameEn": "Canal Bank Plantation (Pit Digging & Preparation)",
+      "nameTe": "కాలువ గట్టున మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 284,
+      "code": "P284",
+      "category": "Plantation",
+      "nameEn": "Tank Bund Plantation (Pit Digging & Preparation)",
+      "nameTe": "చెరువు కట్టపై మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 285,
+      "code": "P285",
+      "category": "Plantation",
+      "nameEn": "Field Bund Plantation (Pit Digging & Preparation)",
+      "nameTe": "పొలం గట్లపై మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 286,
+      "code": "P286",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Mango) (Pit Digging & Preparation)",
+      "nameTe": "మామిడి తోట పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 287,
+      "code": "P287",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Guava) (Pit Digging & Preparation)",
+      "nameTe": "జామ తోట పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 288,
+      "code": "P288",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Citrus) (Pit Digging & Preparation)",
+      "nameTe": "నిమ్మ/బత్తాయి తోట పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 289,
+      "code": "P289",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Jamun) (Pit Digging & Preparation)",
+      "nameTe": "నేరేడు తోట పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 290,
+      "code": "P290",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Sapota) (Pit Digging & Preparation)",
+      "nameTe": "సపోటా తోట పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 291,
+      "code": "P291",
+      "category": "Plantation",
+      "nameEn": "Bamboo Plantation (Pit Digging & Preparation)",
+      "nameTe": "వెదురు తోటల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 292,
+      "code": "P292",
+      "category": "Plantation",
+      "nameEn": "Neem & Pongamia Shelterbelt (Pit Digging & Preparation)",
+      "nameTe": "వేప & కానుగ మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 293,
+      "code": "P293",
+      "category": "Plantation",
+      "nameEn": "Tamarind Avenue Planting (Pit Digging & Preparation)",
+      "nameTe": "చింత మొక్కల పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 294,
+      "code": "P294",
+      "category": "Plantation",
+      "nameEn": "Village Nursery Raising (Pit Digging & Preparation)",
+      "nameTe": "గ్రామ నర్సరీ పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 295,
+      "code": "P295",
+      "category": "Plantation",
+      "nameEn": "School Compound Greenery (Pit Digging & Preparation)",
+      "nameTe": "పాఠశాల ఆవరణ పచ్చదనం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 296,
+      "code": "P296",
+      "category": "Plantation",
+      "nameEn": "Anganwadi Nutrition Garden (Pit Digging & Preparation)",
+      "nameTe": "అంగన్‌వాడీ పోషణ తోట (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 297,
+      "code": "P297",
+      "category": "Plantation",
+      "nameEn": "Community Palle Prakruthi Vanam (Pit Digging & Preparation)",
+      "nameTe": "పల్లె ప్రకృతి వనం అభివృద్ధి (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 298,
+      "code": "P298",
+      "category": "Plantation",
+      "nameEn": "Bruhat Prakruthi Vanam (Pit Digging & Preparation)",
+      "nameTe": "బృహత్ ప్రకృతి వనం పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 299,
+      "code": "P299",
+      "category": "Plantation",
+      "nameEn": "Graveyard Green Belt (Pit Digging & Preparation)",
+      "nameTe": "శ్మశాన వాటిక పచ్చదనం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 300,
+      "code": "P300",
+      "category": "Plantation",
+      "nameEn": "Fodder Grass Development (Pit Digging & Preparation)",
+      "nameTe": "పశుగ్రాస పెంపకం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 301,
+      "code": "P301",
+      "category": "Plantation",
+      "nameEn": "Silvipasture Development (Pit Digging & Preparation)",
+      "nameTe": "సిల్విపాశ్చర్ అభివృద్ధి (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 302,
+      "code": "P302",
+      "category": "Plantation",
+      "nameEn": "Tree Guard & Protection (Pit Digging & Preparation)",
+      "nameTe": "ట్రీ గార్డ్ & మొక్కల రక్షణ (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 303,
+      "code": "P303",
+      "category": "Plantation",
+      "nameEn": "Gap Filling & Replantation (Pit Digging & Preparation)",
+      "nameTe": "ఖాళీ స్థలాల్లో తిరిగి నాటడం (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 304,
+      "code": "P304",
+      "category": "Plantation",
+      "nameEn": "Watering & Maintenance (Pit Digging & Preparation)",
+      "nameTe": "మొక్కలకు నీరు & నిర్వహణ (గుంతల తవ్వకం & సిద్ధత)"
+    },
+    {
+      "id": 305,
+      "code": "P305",
+      "category": "Plantation",
+      "nameEn": "Avenue Plantation (Sapling Plantation)",
+      "nameTe": "రహదారి పక్కన మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 306,
+      "code": "P306",
+      "category": "Plantation",
+      "nameEn": "Block Plantation on Govt Land (Sapling Plantation)",
+      "nameTe": "ప్రభుత్వ భూమిలో బ్లాక్ ప్లాంటేషన్ (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 307,
+      "code": "P307",
+      "category": "Plantation",
+      "nameEn": "Canal Bank Plantation (Sapling Plantation)",
+      "nameTe": "కాలువ గట్టున మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 308,
+      "code": "P308",
+      "category": "Plantation",
+      "nameEn": "Tank Bund Plantation (Sapling Plantation)",
+      "nameTe": "చెరువు కట్టపై మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 309,
+      "code": "P309",
+      "category": "Plantation",
+      "nameEn": "Field Bund Plantation (Sapling Plantation)",
+      "nameTe": "పొలం గట్లపై మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 310,
+      "code": "P310",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Mango) (Sapling Plantation)",
+      "nameTe": "మామిడి తోట పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 311,
+      "code": "P311",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Guava) (Sapling Plantation)",
+      "nameTe": "జామ తోట పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 312,
+      "code": "P312",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Citrus) (Sapling Plantation)",
+      "nameTe": "నిమ్మ/బత్తాయి తోట పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 313,
+      "code": "P313",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Jamun) (Sapling Plantation)",
+      "nameTe": "నేరేడు తోట పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 314,
+      "code": "P314",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Sapota) (Sapling Plantation)",
+      "nameTe": "సపోటా తోట పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 315,
+      "code": "P315",
+      "category": "Plantation",
+      "nameEn": "Bamboo Plantation (Sapling Plantation)",
+      "nameTe": "వెదురు తోటల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 316,
+      "code": "P316",
+      "category": "Plantation",
+      "nameEn": "Neem & Pongamia Shelterbelt (Sapling Plantation)",
+      "nameTe": "వేప & కానుగ మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 317,
+      "code": "P317",
+      "category": "Plantation",
+      "nameEn": "Tamarind Avenue Planting (Sapling Plantation)",
+      "nameTe": "చింత మొక్కల పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 318,
+      "code": "P318",
+      "category": "Plantation",
+      "nameEn": "Village Nursery Raising (Sapling Plantation)",
+      "nameTe": "గ్రామ నర్సరీ పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 319,
+      "code": "P319",
+      "category": "Plantation",
+      "nameEn": "School Compound Greenery (Sapling Plantation)",
+      "nameTe": "పాఠశాల ఆవరణ పచ్చదనం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 320,
+      "code": "P320",
+      "category": "Plantation",
+      "nameEn": "Anganwadi Nutrition Garden (Sapling Plantation)",
+      "nameTe": "అంగన్‌వాడీ పోషణ తోట (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 321,
+      "code": "P321",
+      "category": "Plantation",
+      "nameEn": "Community Palle Prakruthi Vanam (Sapling Plantation)",
+      "nameTe": "పల్లె ప్రకృతి వనం అభివృద్ధి (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 322,
+      "code": "P322",
+      "category": "Plantation",
+      "nameEn": "Bruhat Prakruthi Vanam (Sapling Plantation)",
+      "nameTe": "బృహత్ ప్రకృతి వనం పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 323,
+      "code": "P323",
+      "category": "Plantation",
+      "nameEn": "Graveyard Green Belt (Sapling Plantation)",
+      "nameTe": "శ్మశాన వాటిక పచ్చదనం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 324,
+      "code": "P324",
+      "category": "Plantation",
+      "nameEn": "Fodder Grass Development (Sapling Plantation)",
+      "nameTe": "పశుగ్రాస పెంపకం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 325,
+      "code": "P325",
+      "category": "Plantation",
+      "nameEn": "Silvipasture Development (Sapling Plantation)",
+      "nameTe": "సిల్విపాశ్చర్ అభివృద్ధి (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 326,
+      "code": "P326",
+      "category": "Plantation",
+      "nameEn": "Tree Guard & Protection (Sapling Plantation)",
+      "nameTe": "ట్రీ గార్డ్ & మొక్కల రక్షణ (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 327,
+      "code": "P327",
+      "category": "Plantation",
+      "nameEn": "Gap Filling & Replantation (Sapling Plantation)",
+      "nameTe": "ఖాళీ స్థలాల్లో తిరిగి నాటడం (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 328,
+      "code": "P328",
+      "category": "Plantation",
+      "nameEn": "Watering & Maintenance (Sapling Plantation)",
+      "nameTe": "మొక్కలకు నీరు & నిర్వహణ (మొక్కలు నాటే పని)"
+    },
+    {
+      "id": 329,
+      "code": "P329",
+      "category": "Plantation",
+      "nameEn": "Avenue Plantation (Fencing & Mulching)",
+      "nameTe": "రహదారి పక్కన మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 330,
+      "code": "P330",
+      "category": "Plantation",
+      "nameEn": "Block Plantation on Govt Land (Fencing & Mulching)",
+      "nameTe": "ప్రభుత్వ భూమిలో బ్లాక్ ప్లాంటేషన్ (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 331,
+      "code": "P331",
+      "category": "Plantation",
+      "nameEn": "Canal Bank Plantation (Fencing & Mulching)",
+      "nameTe": "కాలువ గట్టున మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 332,
+      "code": "P332",
+      "category": "Plantation",
+      "nameEn": "Tank Bund Plantation (Fencing & Mulching)",
+      "nameTe": "చెరువు కట్టపై మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 333,
+      "code": "P333",
+      "category": "Plantation",
+      "nameEn": "Field Bund Plantation (Fencing & Mulching)",
+      "nameTe": "పొలం గట్లపై మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 334,
+      "code": "P334",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Mango) (Fencing & Mulching)",
+      "nameTe": "మామిడి తోట పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 335,
+      "code": "P335",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Guava) (Fencing & Mulching)",
+      "nameTe": "జామ తోట పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 336,
+      "code": "P336",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Citrus) (Fencing & Mulching)",
+      "nameTe": "నిమ్మ/బత్తాయి తోట పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 337,
+      "code": "P337",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Jamun) (Fencing & Mulching)",
+      "nameTe": "నేరేడు తోట పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 338,
+      "code": "P338",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Sapota) (Fencing & Mulching)",
+      "nameTe": "సపోటా తోట పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 339,
+      "code": "P339",
+      "category": "Plantation",
+      "nameEn": "Bamboo Plantation (Fencing & Mulching)",
+      "nameTe": "వెదురు తోటల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 340,
+      "code": "P340",
+      "category": "Plantation",
+      "nameEn": "Neem & Pongamia Shelterbelt (Fencing & Mulching)",
+      "nameTe": "వేప & కానుగ మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 341,
+      "code": "P341",
+      "category": "Plantation",
+      "nameEn": "Tamarind Avenue Planting (Fencing & Mulching)",
+      "nameTe": "చింత మొక్కల పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 342,
+      "code": "P342",
+      "category": "Plantation",
+      "nameEn": "Village Nursery Raising (Fencing & Mulching)",
+      "nameTe": "గ్రామ నర్సరీ పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 343,
+      "code": "P343",
+      "category": "Plantation",
+      "nameEn": "School Compound Greenery (Fencing & Mulching)",
+      "nameTe": "పాఠశాల ఆవరణ పచ్చదనం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 344,
+      "code": "P344",
+      "category": "Plantation",
+      "nameEn": "Anganwadi Nutrition Garden (Fencing & Mulching)",
+      "nameTe": "అంగన్‌వాడీ పోషణ తోట (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 345,
+      "code": "P345",
+      "category": "Plantation",
+      "nameEn": "Community Palle Prakruthi Vanam (Fencing & Mulching)",
+      "nameTe": "పల్లె ప్రకృతి వనం అభివృద్ధి (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 346,
+      "code": "P346",
+      "category": "Plantation",
+      "nameEn": "Bruhat Prakruthi Vanam (Fencing & Mulching)",
+      "nameTe": "బృహత్ ప్రకృతి వనం పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 347,
+      "code": "P347",
+      "category": "Plantation",
+      "nameEn": "Graveyard Green Belt (Fencing & Mulching)",
+      "nameTe": "శ్మశాన వాటిక పచ్చదనం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 348,
+      "code": "P348",
+      "category": "Plantation",
+      "nameEn": "Fodder Grass Development (Fencing & Mulching)",
+      "nameTe": "పశుగ్రాస పెంపకం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 349,
+      "code": "P349",
+      "category": "Plantation",
+      "nameEn": "Silvipasture Development (Fencing & Mulching)",
+      "nameTe": "సిల్విపాశ్చర్ అభివృద్ధి (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 350,
+      "code": "P350",
+      "category": "Plantation",
+      "nameEn": "Tree Guard & Protection (Fencing & Mulching)",
+      "nameTe": "ట్రీ గార్డ్ & మొక్కల రక్షణ (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 351,
+      "code": "P351",
+      "category": "Plantation",
+      "nameEn": "Gap Filling & Replantation (Fencing & Mulching)",
+      "nameTe": "ఖాళీ స్థలాల్లో తిరిగి నాటడం (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 352,
+      "code": "P352",
+      "category": "Plantation",
+      "nameEn": "Watering & Maintenance (Fencing & Mulching)",
+      "nameTe": "మొక్కలకు నీరు & నిర్వహణ (కంచె & మల్చింగ్)"
+    },
+    {
+      "id": 353,
+      "code": "P353",
+      "category": "Plantation",
+      "nameEn": "Avenue Plantation (Annual Maintenance)",
+      "nameTe": "రహదారి పక్కన మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 354,
+      "code": "P354",
+      "category": "Plantation",
+      "nameEn": "Block Plantation on Govt Land (Annual Maintenance)",
+      "nameTe": "ప్రభుత్వ భూమిలో బ్లాక్ ప్లాంటేషన్ (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 355,
+      "code": "P355",
+      "category": "Plantation",
+      "nameEn": "Canal Bank Plantation (Annual Maintenance)",
+      "nameTe": "కాలువ గట్టున మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 356,
+      "code": "P356",
+      "category": "Plantation",
+      "nameEn": "Tank Bund Plantation (Annual Maintenance)",
+      "nameTe": "చెరువు కట్టపై మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 357,
+      "code": "P357",
+      "category": "Plantation",
+      "nameEn": "Field Bund Plantation (Annual Maintenance)",
+      "nameTe": "పొలం గట్లపై మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 358,
+      "code": "P358",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Mango) (Annual Maintenance)",
+      "nameTe": "మామిడి తోట పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 359,
+      "code": "P359",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Guava) (Annual Maintenance)",
+      "nameTe": "జామ తోట పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 360,
+      "code": "P360",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Citrus) (Annual Maintenance)",
+      "nameTe": "నిమ్మ/బత్తాయి తోట పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 361,
+      "code": "P361",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Jamun) (Annual Maintenance)",
+      "nameTe": "నేరేడు తోట పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 362,
+      "code": "P362",
+      "category": "Plantation",
+      "nameEn": "Horticulture Orchard (Sapota) (Annual Maintenance)",
+      "nameTe": "సపోటా తోట పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 363,
+      "code": "P363",
+      "category": "Plantation",
+      "nameEn": "Bamboo Plantation (Annual Maintenance)",
+      "nameTe": "వెదురు తోటల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 364,
+      "code": "P364",
+      "category": "Plantation",
+      "nameEn": "Neem & Pongamia Shelterbelt (Annual Maintenance)",
+      "nameTe": "వేప & కానుగ మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 365,
+      "code": "P365",
+      "category": "Plantation",
+      "nameEn": "Tamarind Avenue Planting (Annual Maintenance)",
+      "nameTe": "చింత మొక్కల పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 366,
+      "code": "P366",
+      "category": "Plantation",
+      "nameEn": "Village Nursery Raising (Annual Maintenance)",
+      "nameTe": "గ్రామ నర్సరీ పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 367,
+      "code": "P367",
+      "category": "Plantation",
+      "nameEn": "School Compound Greenery (Annual Maintenance)",
+      "nameTe": "పాఠశాల ఆవరణ పచ్చదనం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 368,
+      "code": "P368",
+      "category": "Plantation",
+      "nameEn": "Anganwadi Nutrition Garden (Annual Maintenance)",
+      "nameTe": "అంగన్‌వాడీ పోషణ తోట (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 369,
+      "code": "P369",
+      "category": "Plantation",
+      "nameEn": "Community Palle Prakruthi Vanam (Annual Maintenance)",
+      "nameTe": "పల్లె ప్రకృతి వనం అభివృద్ధి (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 370,
+      "code": "P370",
+      "category": "Plantation",
+      "nameEn": "Bruhat Prakruthi Vanam (Annual Maintenance)",
+      "nameTe": "బృహత్ ప్రకృతి వనం పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 371,
+      "code": "P371",
+      "category": "Plantation",
+      "nameEn": "Graveyard Green Belt (Annual Maintenance)",
+      "nameTe": "శ్మశాన వాటిక పచ్చదనం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 372,
+      "code": "P372",
+      "category": "Plantation",
+      "nameEn": "Fodder Grass Development (Annual Maintenance)",
+      "nameTe": "పశుగ్రాస పెంపకం (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 373,
+      "code": "P373",
+      "category": "Plantation",
+      "nameEn": "Silvipasture Development (Annual Maintenance)",
+      "nameTe": "సిల్విపాశ్చర్ అభివృద్ధి (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 374,
+      "code": "P374",
+      "category": "Plantation",
+      "nameEn": "Tree Guard & Protection (Annual Maintenance)",
+      "nameTe": "ట్రీ గార్డ్ & మొక్కల రక్షణ (వార్షిక నిర్వహణ)"
+    },
+    {
+      "id": 375,
+      "code": "P375",
+      "category": "Plantation",
+      "nameEn": "Gap Filling & Replantation (Annual Maintenance)",
+      "nameTe": "ఖాళీ స్థలాల్లో తిరిగి నాటడం (వార్షిక నిర్వహణ)"
+    }
+  ]
+}

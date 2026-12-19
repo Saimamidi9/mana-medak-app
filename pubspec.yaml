@@ -1,0 +1,37 @@
+name: mana_medak_gramina_upadhi
+description: "Mana Medak - Gramina Upadhi: Private informational app for Medak District, Telangana showing public VB-G RAM G (FY 2026-27) data for 492 Gram Panchayats across 21 Mandals."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.8.0
+  shared_preferences: ^2.3.2
+  google_sign_in: ^6.2.1
+  image_picker: ^1.1.2
+  share_plus: ^10.0.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/works_375.json
+    - assets/images/app_logo.png
+    - assets/images/help_step1.png
+    - assets/images/help_step2.png
+    - assets/images/help_step3.png
+    - assets/pdfs/job_card_application_form.pdf
+    - assets/pdfs/work_demand_application_form.pdf
+    - assets/pdfs/ekyc_guidance_checklist.pdf
+    - assets/pdfs/medak_vbgramg_summary_fy2026_27.pdf
