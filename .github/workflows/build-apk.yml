@@ -76,11 +76,53 @@ jobs:
                       g = f.read()
                   g = re.sub(r'minSdk\s*=\s*flutter\.minSdkVersion', 'minSdk = 21', g)
                   g = re.sub(r'minSdkVersion\s+flutter\.minSdkVersion', 'minSdkVersion 21', g)
-                  g = re.sub(r'compileSdk\s*=\s*flutter\.compileSdkVersion', 'compileSdk = 34', g)
-                  g = re.sub(r'compileSdkVersion\s+flutter\.compileSdkVersion', 'compileSdkVersion 34', g)
+                  g = re.sub(r'compileSdk\s*=\s*flutter\.compileSdkVersion', 'compileSdk = 35', g)
+                  g = re.sub(r'compileSdkVersion\s+flutter\.compileSdkVersion', 'compileSdkVersion 35', g)
                   with open(gradle_path, "w", encoding="utf-8") as f:
                       f.write(g)
                   print(f"Checked/updated {gradle_path}")
+
+          for settings_path in ("android/settings.gradle.kts", "android/settings.gradle"):
+              if os.path.exists(settings_path):
+                  with open(settings_path, "r", encoding="utf-8") as f:
+                      s = f.read()
+                  s = re.sub(
+                      r'(id\s*\(?\s*["\']org\.jetbrains\.kotlin\.android["\']\s*\)?\s*version\s*["\'])[^"\']+(["\'])',
+                      r'\g<1>1.9.24\g<2>',
+                      s,
+                  )
+                  s = re.sub(
+                      r'(id\s*\(?\s*["\']com\.android\.application["\']\s*\)?\s*version\s*["\'])[^"\']+(["\'])',
+                      r'\g<1>8.3.2\g<2>',
+                      s,
+                  )
+                  with open(settings_path, "w", encoding="utf-8") as f:
+                      f.write(s)
+                  print(f"Updated Kotlin 1.9.24 & AGP 8.3.2 in {settings_path}")
+                  print(s)
+
+          wrapper_path = "android/gradle/wrapper/gradle-wrapper.properties"
+          if os.path.exists(wrapper_path):
+              with open(wrapper_path, "r", encoding="utf-8") as f:
+                  w = f.read()
+              w = re.sub(
+                  r'distributionUrl=.*',
+                  r'distributionUrl=https\://services.gradle.org/distributions/gradle-8.4-all.zip',
+                  w,
+              )
+              with open(wrapper_path, "w", encoding="utf-8") as f:
+                  f.write(w)
+              print(f"Updated Gradle wrapper to 8.4 in {wrapper_path}")
+
+          props_path = "android/gradle.properties"
+          if os.path.exists(props_path):
+              with open(props_path, "r", encoding="utf-8") as f:
+                  p = f.read()
+              if "android.suppressUnsupportedCompileSdk" not in p:
+                  p = p.rstrip() + "\nandroid.suppressUnsupportedCompileSdk=35\n"
+              with open(props_path, "w", encoding="utf-8") as f:
+                  f.write(p)
+              print(f"Updated {props_path}")
           PY
 
       - name: Generate Android launcher icons from app_logo.png (if Pillow available)
