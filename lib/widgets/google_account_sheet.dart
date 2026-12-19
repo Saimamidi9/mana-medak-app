@@ -84,7 +84,7 @@ class GoogleAccountSheet extends StatelessWidget {
                     color: const Color(AppColors.softOrangeBgValue),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
-                      color: const Color(AppColors.accentOrangeValue).withValues(alpha: 0.4),
+                      color: const Color(AppColors.accentOrangeValue).withOpacity(0.4),
                     ),
                   ),
                   child: Row(

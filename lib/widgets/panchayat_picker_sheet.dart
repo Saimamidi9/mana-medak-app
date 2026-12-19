@@ -118,7 +118,7 @@ class _PanchayatPickerSheetState extends State<PanchayatPickerSheet> {
                     fillColor: const Color(AppColors.softGreenBgValue),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(14),
-                      borderSide: BorderSide(color: theme.colorScheme.primary.withValues(alpha: 0.3)),
+                      borderSide: BorderSide(color: theme.colorScheme.primary.withOpacity(0.3)),
                     ),
                   ),
                 ),
