@@ -93,7 +93,7 @@ class _ManaMedakAppState extends State<ManaMedakApp> {
             ),
           ),
         ),
-        cardTheme: CardThemeData(
+        cardTheme: CardTheme(
           color: Colors.white,
           elevation: 1.5,
           shape: RoundedRectangleBorder(
