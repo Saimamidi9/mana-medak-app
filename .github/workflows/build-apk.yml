@@ -1,21 +1,139 @@
 name: Build Release APK
+
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master ]
   workflow_dispatch:
 
 jobs:
-  build:
+  build-apk:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter (3.24.0 stable)
+        uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.24.0'
-          channel: 'stable'
-      - run: flutter pub get
-      - run: flutter build apk --release
-      - uses: actions/upload-artifact@v4
+          channel: stable
+          cache: true
+
+      - name: Verify Flutter environment
+        run: flutter --version
+
+      - name: Generate Android project wrapper (without overwriting app files)
+        run: |
+          if [ ! -d "android" ]; then
+            flutter create --org in.manamedak --project-name mana_medak_gramina_upadhi --platforms=android /tmp/mana_medak_scaffold
+            cp -r /tmp/mana_medak_scaffold/android ./android
+            rm -rf /tmp/mana_medak_scaffold
+          fi
+
+      - name: Configure Android permissions, label & minSdk
+        run: |
+          python3 - <<'PY'
+          import os, re
+
+          manifest_path = "android/app/src/main/AndroidManifest.xml"
+          with open(manifest_path, "r", encoding="utf-8") as f:
+              manifest = f.read()
+
+          perms = [
+              '<uses-permission android:name="android.permission.INTERNET" />',
+              '<uses-permission android:name="android.permission.CAMERA" />',
+              '<uses-feature android:name="android.hardware.camera" android:required="false" />',
+          ]
+          missing = [p for p in perms if p not in manifest]
+          if missing:
+              manifest = manifest.replace(
+                  "<application",
+                  "\n    ".join(missing) + "\n    <application",
+                  1,
+              )
+
+          manifest = re.sub(
+              r'android:label="[^"]*"',
+              'android:label="Mana Medak"',
+              manifest,
+              count=1,
+          )
+          with open(manifest_path, "w", encoding="utf-8") as f:
+              f.write(manifest)
+          print("Updated AndroidManifest.xml successfully.")
+
+          for gradle_path in ("android/app/build.gradle.kts", "android/app/build.gradle"):
+              if os.path.exists(gradle_path):
+                  with open(gradle_path, "r", encoding="utf-8") as f:
+                      g = f.read()
+                  g = re.sub(r'minSdk\s*=\s*flutter\.minSdkVersion', 'minSdk = 21', g)
+                  g = re.sub(r'minSdkVersion\s+flutter\.minSdkVersion', 'minSdkVersion 21', g)
+                  g = re.sub(r'compileSdk\s*=\s*flutter\.compileSdkVersion', 'compileSdk = 34', g)
+                  g = re.sub(r'compileSdkVersion\s+flutter\.compileSdkVersion', 'compileSdkVersion 34', g)
+                  with open(gradle_path, "w", encoding="utf-8") as f:
+                      f.write(g)
+                  print(f"Checked/updated {gradle_path}")
+          PY
+
+      - name: Generate Android launcher icons from app_logo.png (if Pillow available)
+        run: |
+          python3 - <<'PY'
+          import os
+          try:
+              from PIL import Image
+          except ImportError:
+              print("Pillow not installed; keeping default launcher icon.")
+              raise SystemExit(0)
+
+          src = "assets/images/app_logo.png"
+          if not os.path.exists(src):
+              raise SystemExit(0)
+
+          sizes = {
+              "mipmap-mdpi": 48,
+              "mipmap-hdpi": 72,
+              "mipmap-xhdpi": 96,
+              "mipmap-xxhdpi": 144,
+              "mipmap-xxxhdpi": 192,
+          }
+          img = Image.open(src).convert("RGBA")
+          for folder, size in sizes.items():
+              target_dir = os.path.join("android", "app", "src", "main", "res", folder)
+              if os.path.isdir(target_dir):
+                  resized = img.resize((size, size), Image.Resampling.LANCZOS)
+                  resized.save(os.path.join(target_dir, "ic_launcher.png"), "PNG")
+                  print(f"Generated {folder}/ic_launcher.png ({size}x{size})")
+          PY
+
+      - name: Install dependencies (flutter pub get)
+        run: flutter pub get
+
+      - name: Run unit tests (verify all 492 GPs & exact totals)
+        run: |
+          if [ -d "test" ]; then
+            flutter test
+          else
+            echo "No test/ directory found; skipping unit tests."
+          fi
+
+      - name: Build Release APK
+        run: flutter build apk --release
+
+      - name: Show built APK info
+        run: |
+          ls -lh build/app/outputs/flutter-apk/app-release.apk
+
+      - name: Upload Release APK Artifact
+        uses: actions/upload-artifact@v4
         with:
           name: mana-medak-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30
